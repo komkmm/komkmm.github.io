@@ -7,7 +7,7 @@
 {% endunless %} -->
 
 {% unless site.atom_feed.hide %}
-  <link href="https://komkmm.github.io/about/" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
+  <link href="{{ '/feed.xml' | relative_url }}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
 {% endunless %}
 
 <!-- https://t.co/dKP3o1e -->
