@@ -21,6 +21,7 @@ I'm a Research Engineer at Neosapience, where I develop video and image generati
   - Exchange student at Singapore Management University, Spring 2017
 
 # Publications
+* <b>PixSwap: High-Resolution Face Swapping for Effective Reflection of Identity via Pixel-Level Supervision with Synthetic Paired Dataset</b><br /><span style="font-size: 0.85em">Taewoo Kim, Geonsu Lee, <b>Hyukgi Lee</b>, Seongtae Kim, Younggun Lee<br /><i>WACV 2025</i> <a href="https://ieeexplore.ieee.org/document/10943978">[paper]</a></span>
 * <b>C<sup>3</sup>: Contrastive Learning for Cross-domain Correspondence in Few-shot Image Generation</b><br /><span style="font-size: 0.85em"><b>Hyuk-Gi Lee</b>, Gi-Cheon Kang, Chang-Hoon Jeong, Han-Wool Sul, Byoung-Tak Zhang<br /><i>NeurIPS 2021 Workshop on CtrlGen</i> <a href="https://ctrlgenworkshop.github.io/camready/40/CameraReady/NIPS_Workshop_camera_ready.pdf">[paper]</a> <a href="https://github.com/komkmm/komkmm.github.io/files/7801612/ctrlgen_poster.pdf">[poster]</a></span>
 * <b>A Study on Analysis of Human and Machine Visual Attention Map for Visual Question Answering</b><br /><span style="font-size: 0.85em"><b>Hyuk-Gi Lee</b>, Yu-Jung Heo, Byoung-Tak Zhang<br /><i>Korea Computer Congress 2020</i> <a href="https://github.com/komkmm/komkmm.github.io/blob/master/assets/paper/KCC2020_HGLeeHZ.pdf">[paper]</a></span>
 
