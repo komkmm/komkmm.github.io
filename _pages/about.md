@@ -3,7 +3,7 @@ permalink: /
 title: "About"
 ---
 
-I'm a Research Engineer at Neosapience, where I develop video and image generation models for talking avatars. My work focuses on making diffusion models faster and better through few-step distillation and post-training with reinforcement learning and reward models. More recently, I have also been working on LLM fine-tuning and evaluation. I received my M.S. from Seoul National University, advised by Prof. Byoung-Tak Zhang.
+I'm a Research Engineer at Neosapience, where I develop video and image generation models for talking avatars. My work focuses on making diffusion models faster and better through few-step distillation and post-training with reinforcement learning and reward models. More recently, I have been bringing the same focus on post-training and evaluation to LLMs. I received my M.S. from Seoul National University, advised by Prof. Byoung-Tak Zhang.
 
 # Experience
 * <b>Research Engineer</b>, Neosapience, Mar 2022 – Present  
